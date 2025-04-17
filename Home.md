@@ -24,5 +24,3 @@ RepoCloner is a tool to clone any GitHub repository quickly and efficiently. Its
 - [Contributing](https://github.com/rajeevkr945/RepoCloner/wiki/Contributing): See how you can contribute to the project.
 
 ---
-
-Would you like me to also draft the content for the sub-pages (e.g., Getting Started, Usage Guide, etc.)? Let me know!
